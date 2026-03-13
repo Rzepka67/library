@@ -1,0 +1,24 @@
+{
+  "name": "@rzepka/biblioteka4a",
+  "version": "0.1.0",
+  "description": "",
+  "homepage": "https://github.com/Rzepka67/library#readme",
+  "bugs": {
+    "url": "https://github.com/Rzepka67/library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rzepka67/library.git"
+  },
+  "license": "ISC",
+  "author": "rzepka",
+  "types": "dist/indes.d.ts",
+  "files": ["dist/**/*"],
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "typescript": "^3.6.4"
+  }
+}
